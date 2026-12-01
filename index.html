@@ -152,10 +152,11 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
       <div class="card"><h3>Installer</h3><p><code>jazo install</code> déploie toute la pile&nbsp;: passerelle, modèles, authentification, supervision, audit.</p></div>
       <div class="card"><h3>Recetter</h3><p><code>jazo verify --full</code> rejoue le parcours d'un utilisateur et rend un verdict, sans aucun secret dans son rapport.</p></div>
     </div>
-<pre><span class="c"># Essai sur un portable, sans GPU (environ 13 minutes)</span>
-make build
-./bin/jazo preflight
-./bin/jazo install --profile local</pre>
+<pre><span class="c"># Essai sur un portable, sans GPU (environ 11 minutes)</span>
+<span class="c"># Archive signée : github.com/jazo-ai/jazo/releases</span>
+./jazo preflight
+./jazo install --profile local
+./jazo verify --full</pre>
   </div>
 </section>
 
